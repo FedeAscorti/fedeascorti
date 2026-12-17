@@ -16,7 +16,7 @@ I build end-to-end enterprise applications, with a focus on backend and software
 - Build and maintain corporate applications for Internal Sites.
 - Initiated and developed a conversational AI agent that recommends templates, languages and configurations to automate internal site creation.
 
-Most of my work lives in private repositories, so my contribution graph shows more than the public repos below.
+Most of my work lives in private repositories.
 
 ## Tech stack
 
